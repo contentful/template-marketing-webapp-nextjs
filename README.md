@@ -318,7 +318,7 @@ $~$
 <!-- FOOTNOTES -->
 
 [^1]: [Next.js docs](https://nextjs.org/docs/getting-started)
-[^2]: [React Query](https://tanstack.com/query/v4/docs/overview)
+[^2]: [React Query](https://tanstack.com/query/v4/docs/framework/react/overview)
 [^3]: [GraphQL docs](https://graphql.org/learn/)
 [^4]: [graphql-codegen](https://www.the-guild.dev/graphql/codegen)
 [^5]: [TypeScript](https://www.typescriptlang.org/)
